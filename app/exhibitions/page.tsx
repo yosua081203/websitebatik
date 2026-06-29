@@ -1,0 +1,1 @@
+export default function ExhibitionsPage() { return <h1>Daftar Pameran Virtual</h1>; }

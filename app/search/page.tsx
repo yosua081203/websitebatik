@@ -1,0 +1,1 @@
+export default function SearchPage() { return <h1>Halaman Pencarian (Europeana Style)</h1>; }

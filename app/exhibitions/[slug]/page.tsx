@@ -1,0 +1,1 @@
+export default function ExhibitionDetailPage() { return <h1>Detail Pameran</h1>; }
